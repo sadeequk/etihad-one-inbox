@@ -19,6 +19,7 @@ export class InboxService {
     user: AuthUser,
     input: { channel: string; kind: 'text' | 'voice' | 'image'; senderName?: string; senderPhone?: string; body?: string; media?: { buffer: Buffer; mime: string; name: string } },
   ) {
+    if (user.role !== 'admin') throw new ForbiddenException('Only the front office can add incoming messages');
     if (!input.body?.trim() && !input.media) throw new BadRequestException('Send some text, a voice note or an image.');
     const row = await queryOne(
       `INSERT INTO messages (channel, kind, sender_name, sender_phone, body, media, media_mime, media_name, created_by)
@@ -101,6 +102,7 @@ export class InboxService {
   }
 
   async closeMessage(user: AuthUser, id: number) {
+    if (user.role !== 'admin') throw new ForbiddenException('Only the front office can close a message');
     await this.getMessage(user, id);
     await query(`UPDATE messages SET status = 'done', updated_at = now() WHERE id = $1`, [id]);
     await query(`UPDATE drafts SET status = 'rejected', reviewed_by = $2, reviewed_at = now(), review_note = 'Closed with message' WHERE message_id = $1 AND status = 'pending'`, [id, user.id]);

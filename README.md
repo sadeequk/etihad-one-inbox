@@ -2,8 +2,8 @@
 
 One inbox for every department. Staff paste in WhatsApp messages, voice notes, receipt photos, bank SMS and emails, in English, Urdu or Roman Urdu. An AI agent reads each one, looks up plots, owners, dealers and dues, and drafts records for the right departments. **Nothing is saved until a staff member from that department approves it.**
 
-- **Live demo:** LIVE_URL
-- **API:** API_URL (health check: API_URL/health)
+- **Live demo:** <https://etihad-one-inbox-ten.vercel.app>
+- **API:** <https://etihad-one-inbox-api-lake.vercel.app> (health check: <https://etihad-one-inbox-api-lake.vercel.app/health>)
 
 ## Contents
 

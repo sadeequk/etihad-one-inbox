@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="460" viewBox="0 0 700 460">
+  <rect width="700" height="460" fill="#ffffff"/>
+  <rect x="15" y="15" width="670" height="430" fill="none" stroke="#1d6f42" stroke-width="3"/>
+  <g font-family="Geeza Pro, Noto Nastaliq Urdu, Arial" fill="#111" text-anchor="end">
+    <text x="650" y="70" font-size="32" font-weight="bold">اتحاد ٹاؤن — وصولی رسید</text>
+    <text x="650" y="130" font-size="24">نام: فرحان قریشی</text>
+    <text x="650" y="175" font-size="24">پلاٹ نمبر: A-121</text>
+    <text x="650" y="220" font-size="24">رقم: 50,000 روپے، پچاس ہزار روپے</text>
+    <text x="650" y="265" font-size="24">تاریخ: 18-12-2026</text>
+    <text x="650" y="310" font-size="24">طریقہ ادائیگی: نقد</text>
+    <text x="650" y="355" font-size="24">رسید نمبر: 4471</text>
+  </g>
+  <text x="40" y="420" font-family="Helvetica" font-size="18" fill="#555">Received by: Front Office</text>
+  <text x="60" y="300" font-family="Helvetica" font-size="64" fill="#c0392b" opacity="0.15" transform="rotate(-18 200 330)">SAMPLE</text>
+</svg>

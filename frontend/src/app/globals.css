@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+}
+
+.urdu {
+  /* Latin (English, Roman Urdu) stays in the UI font; Urdu script falls through to an Arabic-script font.
+     Direction comes from dir="auto" on the element, so Roman Urdu stays left-to-right. */
+  font-family: var(--font-geist-sans), 'Noto Nastaliq Urdu', 'Geeza Pro', 'Noto Naskh Arabic', sans-serif;
+  line-height: 1.9;
+}

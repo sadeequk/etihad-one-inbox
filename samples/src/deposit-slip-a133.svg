@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560">
+  <rect width="900" height="560" fill="#f7f3e8"/>
+  <rect x="20" y="20" width="860" height="520" fill="none" stroke="#2f4f6f" stroke-width="3"/>
+  <text x="450" y="70" text-anchor="middle" font-family="Helvetica" font-size="28" font-weight="bold" fill="#2f4f6f">CITY COMMERCIAL BANK LTD</text>
+  <text x="450" y="105" text-anchor="middle" font-family="Helvetica" font-size="18" fill="#2f4f6f">CASH DEPOSIT SLIP — Customer Copy</text>
+  <g font-family="Helvetica" font-size="18" fill="#222">
+    <text x="50" y="160">Branch: Raiwind Road, Lahore</text><text x="600" y="160">Date: 19-12-2026</text>
+    <text x="50" y="205">Account Title: ETIHAD TOWN (PVT) LTD</text>
+    <text x="50" y="245">Account No: 0420-7001234567</text>
+    <text x="50" y="285">Depositor Name: Nasreen Bibi</text><text x="560" y="285">CNIC: 35201-7654321-2</text>
+    <text x="50" y="325">Purpose / Ref: Plot A-133 January installment</text>
+    <text x="50" y="380" font-size="24" font-weight="bold">Amount: Rs. 50,000/-</text>
+    <text x="50" y="415">In words: Fifty Thousand Rupees Only</text>
+    <text x="50" y="470">Transaction ID: CCB-551902</text><text x="600" y="470">Cashier: 114</text>
+  </g>
+  <text x="520" y="440" font-family="Helvetica" font-size="64" fill="#c0392b" opacity="0.18" transform="rotate(-18 640 400)">SAMPLE</text>
+</svg>
